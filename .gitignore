@@ -1,0 +1,27 @@
+# virtual env
+venv310/
+.venv/
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# dataset videos
+raw_videos/
+wlas-complete/
+WLASL/start_kit/raw_videos/
+
+# processed/generated files
+processed/
+models/
+
+# logs
+*.log
+
+# vscode
+.vscode/
+WLASL/
+# system files
+.DS_Store
+Thumbs.db
